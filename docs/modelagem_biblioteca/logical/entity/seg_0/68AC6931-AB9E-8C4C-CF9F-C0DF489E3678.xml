@@ -25,8 +25,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>4</dataTypePrecision>
-<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="nome" id="4C360843-BEC0-8B47-6781-7E96B3D369D2">
 <createdBy>Enzo</createdBy>
@@ -41,7 +41,7 @@
 <dataTypeSize>800</dataTypeSize>
 <ownDataTypeParameters>800,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="descricao" id="11A8371D-8C22-2DB0-1C27-F7BAC6EB01B4">
+<Attribute name="sinopse" id="11A8371D-8C22-2DB0-1C27-F7BAC6EB01B4">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-11-24 18:03:50 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
@@ -50,22 +50,8 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50000</dataTypeSize>
-<ownDataTypeParameters>50000,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="tipo_obra" id="17562BA6-99FA-DB8F-FC00-DB5814D1D123">
-<createdBy>Enzo</createdBy>
-<createdTime>2026-11-24 19:59:16 UTC</createdTime>
-<ownerDesignName>modelagem_biblioteca</ownerDesignName>
-<engineerTo>
-<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>20</dataTypeSize>
-<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT040</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="data_lancamento" id="045F954B-4ECB-FB95-7032-883B31242240">
 <createdBy>Enzo</createdBy>

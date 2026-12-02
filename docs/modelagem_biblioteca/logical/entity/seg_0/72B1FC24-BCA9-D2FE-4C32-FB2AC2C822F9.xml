@@ -1,7 +1,7 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8529DBDF-451C-FBBD-1176-7FE946331447" name="Duracao">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="72B1FC24-BCA9-D2FE-4C32-FB2AC2C822F9" name="manga">
 <createdBy>Enzo</createdBy>
-<createdTime>2026-11-24 17:46:19 UTC</createdTime>
+<createdTime>2026-12-02 12:56:16 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
 <engineerTo>
 <item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
@@ -15,9 +15,9 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="id_duracao" id="DE3CEC9F-BF0D-7645-2B84-511B0D985691">
+<Attribute name="volume" id="31448154-7255-EEDE-7640-4689D85E298E">
 <createdBy>Enzo</createdBy>
-<createdTime>2026-11-24 19:16:53 UTC</createdTime>
+<createdTime>2026-12-02 13:17:56 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
 <engineerTo>
 <item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
@@ -25,12 +25,12 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>4</dataTypePrecision>
-<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<dataTypePrecision>100</dataTypePrecision>
+<ownDataTypeParameters>,100,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="durac_min" id="FE1EA435-D354-48DA-90D1-D83DC702515A">
+<Attribute name="capitulos" id="4AEF5A3E-21EA-D19C-F744-DCA8A29C78D6">
 <createdBy>Enzo</createdBy>
-<createdTime>2026-11-24 19:17:06 UTC</createdTime>
+<createdTime>2026-12-02 13:16:02 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
 <engineerTo>
 <item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
@@ -38,22 +38,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>3</dataTypePrecision>
-<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<dataTypePrecision>100</dataTypePrecision>
+<ownDataTypeParameters>,100,</ownDataTypeParameters>
 </Attribute>
 </attributes>
-<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="35507814-FA48-AEA2-E1EE-9750A35F6E0E" name="Duracao PK">
-<createdBy>Enzo</createdBy>
-<createdTime>2026-11-24 19:17:04 UTC</createdTime>
-<ownerDesignName>modelagem_biblioteca</ownerDesignName>
-<engineerTo>
-<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
-</engineerTo>
-<pk>true</pk>
-<usedAttributes>
-<attributeRef>DE3CEC9F-BF0D-7645-2B84-511B0D985691</attributeRef>
-</usedAttributes>
-</identifier>
-</identifiers>
 </Entity>
