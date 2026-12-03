@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="68AC6931-AB9E-8C4C-CF9F-C0DF489E3678" name="Obras">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="68AC6931-AB9E-8C4C-CF9F-C0DF489E3678" name="obra">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-11-24 17:42:40 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
@@ -64,6 +64,36 @@
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nota" id="48A3560D-2AC2-000A-65F0-261472CF6046">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:18:45 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo" id="E3839C40-1CB4-D28C-6E3D-20507CD38B50">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:49:59 UTC</createdTime>
+<generatorID>D818084B-72BE-ED88-AF9F-2149D81F9EB3</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>D510824B-40EC-E9FC-B982-D0941B191698</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

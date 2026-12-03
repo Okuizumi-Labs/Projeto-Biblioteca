@@ -15,6 +15,21 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_obra" id="EBD92162-EC9E-FC61-3AA5-F9EAD0385BD3">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:56:29 UTC</createdTime>
+<generatorID>87B2D14D-4CB5-F2F4-E16F-5892A8AB8C7C</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>9AD3AEEA-4C9A-0B77-0CF5-29B869DDF5EE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="temporadas" id="C959E887-E214-B411-D14E-BBB5EC0361E4">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-12-02 13:06:36 UTC</createdTime>
@@ -42,4 +57,18 @@
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="94E76FF0-A811-87F9-F10B-AC6D8B641060" name="serie PK">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:56:49 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>EBD92162-EC9E-FC61-3AA5-F9EAD0385BD3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
 </Entity>

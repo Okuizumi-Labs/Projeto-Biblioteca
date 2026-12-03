@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F6AF7211-C5DD-4DCA-BB71-41F64A48E30C" name="light novel">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F6AF7211-C5DD-4DCA-BB71-41F64A48E30C" name="light_novel">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-12-02 12:39:16 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
@@ -15,6 +15,21 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_obra" id="AC31C820-DD52-B649-6C6A-58D787020DF8">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:58:35 UTC</createdTime>
+<generatorID>DB264BBC-66F3-C911-DD17-0C9174309B4B</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>9AD3AEEA-4C9A-0B77-0CF5-29B869DDF5EE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="volume" id="B26F317C-B0A3-ACCE-8BA0-352B69ABD6B7">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-12-02 13:22:39 UTC</createdTime>
@@ -41,5 +56,49 @@
 <dataTypePrecision>100</dataTypePrecision>
 <ownDataTypeParameters>,100,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="id_autor" id="2F4BEF83-9305-34CE-0169-3BE63ECA2146">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:48:39 UTC</createdTime>
+<generatorID>3D7F760F-50FE-DB6B-6E58-86B62F781686</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>7F7DB25B-1B8E-80E5-D490-AD9F7D13CA9F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_demografia" id="F41C0B03-1F4F-B07A-942B-F521157A3311">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:55:01 UTC</createdTime>
+<generatorID>EB28D276-393C-B639-8A08-9A7E47137A90</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>66B8617D-BED1-4410-1E6E-34CDA6E2480D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="ACFBF76C-AB57-429E-372D-80C1919E436E" name="light novel PK">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:58:38 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AC31C820-DD52-B649-6C6A-58D787020DF8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
 </Entity>

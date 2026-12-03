@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="67ECE8BD-A5D7-89E4-9E07-669E1FBEE161" name="obra_categoria">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:04:23 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_obra" id="AD7ED436-1141-BDE4-C0F8-96B510E800AA">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:04:35 UTC</createdTime>
+<generatorID>520F68CC-4009-3154-6741-4E52E1569B50</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>9AD3AEEA-4C9A-0B77-0CF5-29B869DDF5EE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_categoria" id="62B58038-6CB8-730E-014A-0D5EAF856317">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:04:42 UTC</createdTime>
+<generatorID>6817D791-6861-2811-6458-56B3A73AD3E3</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>1B5E486A-3086-AF6B-F81C-AA693E27D21E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FCAFE838-C5CF-E494-0EC7-AC543E0D7DDC" name="obra_categoria PK">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:04:35 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AD7ED436-1141-BDE4-C0F8-96B510E800AA</attributeRef>
+<attributeRef>62B58038-6CB8-730E-014A-0D5EAF856317</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

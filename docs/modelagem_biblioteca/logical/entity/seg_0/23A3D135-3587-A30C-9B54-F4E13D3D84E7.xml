@@ -38,23 +38,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>30</dataTypeSize>
-<ownDataTypeParameters>30,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="id_obra" id="F98FCD12-4DDD-7540-A4F3-522B530DA8E1">
-<createdBy>Enzo</createdBy>
-<createdTime>2026-11-27 20:28:42 UTC</createdTime>
-<generatorID>850B1386-7A1D-1FA4-5761-8A2ABDB4FC5A</generatorID>
-<ownerDesignName>modelagem_biblioteca</ownerDesignName>
-<engineerTo>
-<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
-</engineerTo>
-<referedAttribute>9AD3AEEA-4C9A-0B77-0CF5-29B869DDF5EE</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>3</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

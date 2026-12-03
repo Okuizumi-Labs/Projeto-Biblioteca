@@ -15,6 +15,21 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_obra" id="6D026ECB-BE5F-64C9-2E8C-E3321F5F3AE9">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:57:32 UTC</createdTime>
+<generatorID>843DDEE8-6332-52BF-C45A-199A52166CC7</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>9AD3AEEA-4C9A-0B77-0CF5-29B869DDF5EE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="capitulos" id="A42B3990-5AAA-A4EF-A62B-3EB698BBC0B8">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-12-02 13:19:53 UTC</createdTime>
@@ -41,5 +56,49 @@
 <dataTypeSize>100</dataTypeSize>
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="id_autor" id="49BCD786-E2D6-9116-D315-0C7CF9C79CDA">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:49:19 UTC</createdTime>
+<generatorID>F792C793-A1D4-A1A4-2823-F58AD892BA8B</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>7F7DB25B-1B8E-80E5-D490-AD9F7D13CA9F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_demografia" id="1165B251-94BE-1F3A-76D5-252DE25E230E">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 13:55:12 UTC</createdTime>
+<generatorID>B177CD8C-6D6E-643C-E88A-6A197E8F589B</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>66B8617D-BED1-4410-1E6E-34CDA6E2480D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FA7D8697-08B1-D79F-1E6C-AEEC2D34E58D" name="novel PK">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:57:34 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6D026ECB-BE5F-64C9-2E8C-E3321F5F3AE9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
 </Entity>

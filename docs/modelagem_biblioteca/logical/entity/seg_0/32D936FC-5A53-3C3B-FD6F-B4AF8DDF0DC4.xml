@@ -15,7 +15,22 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="desenvolvedora" id="8CADCB5D-29E1-E095-D8BE-1D44454098D6">
+<Attribute name="id_obra" id="813504B9-82D5-E8D8-3ED3-3C8B5F8BF520">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:57:20 UTC</createdTime>
+<generatorID>5F74BE16-614D-3EFE-E41A-FD50C1651FFD</generatorID>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<referedAttribute>9AD3AEEA-4C9A-0B77-0CF5-29B869DDF5EE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dev" id="8CADCB5D-29E1-E095-D8BE-1D44454098D6">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-12-02 13:25:42 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
@@ -29,4 +44,18 @@
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C82A31C8-5A76-31EF-24C5-ABC13059DB83" name="jogos PK">
+<createdBy>Enzo</createdBy>
+<createdTime>2026-12-03 12:57:23 UTC</createdTime>
+<ownerDesignName>modelagem_biblioteca</ownerDesignName>
+<engineerTo>
+<item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>813504B9-82D5-E8D8-3ED3-3C8B5F8BF520</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
 </Entity>

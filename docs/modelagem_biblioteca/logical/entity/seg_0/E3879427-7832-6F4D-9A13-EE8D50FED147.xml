@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E3879427-7832-6F4D-9A13-EE8D50FED147" name="Estudio">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E3879427-7832-6F4D-9A13-EE8D50FED147" name="estudio">
 <createdBy>Enzo</createdBy>
 <createdTime>2026-11-24 19:15:19 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>

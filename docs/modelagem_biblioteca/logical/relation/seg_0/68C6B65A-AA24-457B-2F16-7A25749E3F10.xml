@@ -1,18 +1,19 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_11" directorySegmentName="seg_0" id="232F5A87-9B37-16AB-BB6F-24BA9E3F5DBD">
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_17" directorySegmentName="seg_0" id="68C6B65A-AA24-457B-2F16-7A25749E3F10">
 <createdBy>Enzo</createdBy>
-<createdTime>2026-12-02 13:24:41 UTC</createdTime>
+<createdTime>2026-12-03 13:32:14 UTC</createdTime>
 <ownerDesignName>modelagem_biblioteca</ownerDesignName>
 <engineerTo>
 <item key="2166B452-68DF-D46D-60E7-B8F4BC89BCB3" value="true"/>
 </engineerTo>
-<identifying>false</identifying>
+<sourcePk>4FFAE889-3201-30AD-482A-B44AE4633A70</sourcePk>
+<identifying>true</identifying>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
-<sourceCardinality>*</sourceCardinality>
+<sourceCardinality>1</sourceCardinality>
 <sourceEntity>68AC6931-AB9E-8C4C-CF9F-C0DF489E3678</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>
-<targetEntity>2FD33F89-4349-1B8A-638D-9343F45C4052</targetEntity>
+<targetEntity>FA96149D-0771-DF13-79A6-C90E6D28D0E6</targetEntity>
 <transferable>true</transferable>
 <deleteRule>NO ACTION</deleteRule>
 </Relation>
